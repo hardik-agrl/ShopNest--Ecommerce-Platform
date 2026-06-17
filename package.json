@@ -1,0 +1,18 @@
+{
+  "name": "shopnest-ecommerce-platform",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix frontend",
+    "dev:full": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "seed": "npm run seed --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "9.2.1"
+  },
+  "overrides": {
+    "shell-quote": "1.8.4"
+  }
+}
