@@ -1,6 +1,6 @@
 # ShopNest
 
-ShopNest is a full-stack e-commerce portfolio project built with React, Node.js,
+ShopNest is a full-stack e-commerce project built with React, Node.js,
 Express, and MongoDB. The frontend includes a demo mode, so the complete shopping
 flow can be explored before connecting a database.
 
